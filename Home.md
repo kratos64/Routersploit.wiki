@@ -1,0 +1,1 @@
+Find Router Exploitation Vulnerability on Kali Linux 2016.2 (Router Exploitation Framework) Find Vulnerability of any router exploitation.The RouterSploit Framework is an open-source exploitation framework dedicated to embedded devices
